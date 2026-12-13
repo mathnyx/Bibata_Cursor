@@ -164,6 +164,35 @@
     "#179DD8": "#3A94C5"
   },
 
+  // Penumbra: tema do painel e do app de MC (13/12/2026). Miolo creme, contorno grafite:
+  // visivel no fundo escuro e no branco. Acentos dos papeis do tema.
+  "Penumbra": {
+    "#00FF00": "#D4CEC2",
+    "#0000FF": "#2A2B2E",
+    "#FF0000": "#D4CEC2",
+
+    "#32A0DA": "#B3A4C8",
+    "#F05024": "#D99A8C",
+    "#7EBA41": "#9FBF8F",
+    "#FCB813": "#C9A96E",
+
+    "#96C865": "#D4CEC2",
+    "#FDBE2A": "#D4CEC2",
+    "#4FADDF": "#D4CEC2",
+    "#F1613A": "#D4CEC2",
+
+    "white":   "#D4CEC2",
+    "#FFFFFF": "#D4CEC2",
+    "#FE0000": "#D99A8C",
+    "#5F3BE4": "#B3A4C8",
+    "#06B231": "#9FBF8F",
+    "#F27400": "#D9A066",
+    "#606060": "#A8A296",
+    "#2C2C2C": "#C9A96E",
+    "#0A6857": "#9FBF8F",
+    "#179DD8": "#B3A4C8"
+  },
+
   "CatMocha": {
     "#00FF00": "#1E1E2E",
     "#0000FF": "#BAC2DE",
