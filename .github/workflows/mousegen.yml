@@ -44,6 +44,7 @@ jobs:
       VERSION: ${{ inputs.version }}
       MOUSE_COLORS: ${{ inputs.colors }}
       MOUSE_LEFTHAND: ${{ inputs.leftHanded }}
+      MOUSE_SIZES: ${{ inputs.sizes }}
       MOUSEGEN_OPTS: -Dwincur.PNGEncoder=${{ inputs.zopfliPNG && 'zopfli' || '' }}
 
     steps:
