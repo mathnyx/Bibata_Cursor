@@ -53,7 +53,7 @@
     "right":   ["", "Left-handed"],
     "outline": ["", "Thin", "Hairline"],
     "shadow":  [""], // Linux: --var "shadow=" --var "shadow=NoShadow"
-    "size":    ["Normal", "Medium", "Large"], // Linux: --var "size="
+    "size":    ["XSmall", "Small", "Normal", "Medium", "Large"], // Linux: --var "size="
     "version": ["2.0.7-stanio-test"],
     "sizeBracket": ["[${size}]"],
     "outlineAndShadow": ["(${outline}, ${shadow})"],
@@ -67,6 +67,8 @@
       "Hairline": "hairline",
       "Shadow": "shadow",
       "NoShadow": "w/o shadow",
+      "XSmall": "x-small",
+      "Small": "small",
       "Normal": "",
       "Medium": "medium",
       "Large": "large",
