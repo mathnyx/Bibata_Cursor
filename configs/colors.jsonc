@@ -193,6 +193,62 @@
     "#179DD8": "#B3A4C8"
   },
 
+  // Rose Pine (palette.json oficial, rose-pine/palette), na forma das versoes BreezeX:
+  // RosePine com miolo base e contorno text; RoseDawn o inverso. 16/12/2026.
+  "RosePine": {
+    "#00FF00": "#191724",
+    "#0000FF": "#E0DEF4",
+    "#FF0000": "#191724",
+
+    "#32A0DA": "#9CCFD8",
+    "#F05024": "#EB6F92",
+    "#7EBA41": "#31748F",
+    "#FCB813": "#F6C177",
+
+    "#96C865": "#191724",
+    "#FDBE2A": "#191724",
+    "#4FADDF": "#191724",
+    "#F1613A": "#191724",
+
+    "white": "#191724",
+    "#FFFFFF": "#191724",
+    "#FE0000": "#EB6F92",
+    "#5F3BE4": "#C4A7E7",
+    "#06B231": "#9CCFD8",
+    "#F27400": "#EBBCBA",
+    "#606060": "#908CAA",
+    "#2C2C2C": "#F6C177",
+    "#0A6857": "#31748F",
+    "#179DD8": "#9CCFD8"
+  },
+
+  "RoseDawn": {
+    "#00FF00": "#FAF4ED",
+    "#0000FF": "#464261",
+    "#FF0000": "#FAF4ED",
+
+    "#32A0DA": "#56949F",
+    "#F05024": "#B4637A",
+    "#7EBA41": "#286983",
+    "#FCB813": "#EA9D34",
+
+    "#96C865": "#FAF4ED",
+    "#FDBE2A": "#FAF4ED",
+    "#4FADDF": "#FAF4ED",
+    "#F1613A": "#FAF4ED",
+
+    "white": "#FAF4ED",
+    "#FFFFFF": "#FAF4ED",
+    "#FE0000": "#B4637A",
+    "#5F3BE4": "#907AA9",
+    "#06B231": "#56949F",
+    "#F27400": "#D7827E",
+    "#606060": "#797593",
+    "#2C2C2C": "#EA9D34",
+    "#0A6857": "#286983",
+    "#179DD8": "#56949F"
+  },
+
   "CatMocha": {
     "#00FF00": "#1E1E2E",
     "#0000FF": "#BAC2DE",
